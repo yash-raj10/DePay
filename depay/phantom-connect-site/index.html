@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DePay - Connect Phantom Wallet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="emoji">💸</div>
+            <h1>DePay</h1>
+            <p class="subtitle">Connect your Phantom wallet</p>
+            
+            <div id="status" class="status-box hidden"></div>
+            
+            <div id="disconnected-view">
+                <button id="connectBtn" class="btn btn-primary">
+                    <svg width="24" height="24" viewBox="0 0 128 128" fill="none">
+                        <path d="M95.5 27.5L102.5 34.5L95.5 41.5L88.5 34.5L95.5 27.5Z" fill="white"/>
+                        <path d="M64 0L38 26L64 52L90 26L64 0Z" fill="white"/>
+                        <path d="M32.5 86.5L39.5 93.5L32.5 100.5L25.5 93.5L32.5 86.5Z" fill="white"/>
+                        <path d="M64 76L38 102L64 128L90 102L64 76Z" fill="white"/>
+                    </svg>
+                    Connect Phantom Wallet
+                </button>
+                <a href="https://phantom.app/download" target="_blank" class="download-link">
+                    Don't have Phantom? Download here →
+                </a>
+            </div>
+            
+            <div id="connected-view" class="hidden">
+                <div class="badge">✅ Connected</div>
+                <div class="wallet-address">
+                    <p class="wallet-label">Your Wallet Address</p>
+                    <p id="walletAddress" class="address-text"></p>
+                </div>
+                <div class="success-message">
+                    🎉 Wallet connected successfully! You can now use DePay on social media.
+                </div>
+                <button id="disconnectBtn" class="btn btn-secondary">Disconnect</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
